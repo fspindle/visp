@@ -357,7 +357,7 @@ int main(int argc, const char **argv)
   }
   catch (vpException &e) {
     std::cout << "Catch an exception: " << e.getMessage() << std::endl;
-    return EXIT_SUCCESS;
+    return EXIT_FAILURE;
   }
 }
 #else

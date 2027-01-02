@@ -157,6 +157,7 @@ coverage = { cmd = [
   "--exclude", "modules/gui",
   "--exclude", "modules/core/src/math/matrix/private",
   "--exclude", "modules/core/src/image/private",
+  "--exclude", "modules/core/src/tools/file/basisu_miniz.h",
   "--exclude", "modules/io/src/image/private",
   "--exclude", "modules/vision/src/pose-estimation/private",
   "--exclude", "modules/robot/src/real-robot/biclops/private",

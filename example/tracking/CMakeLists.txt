@@ -127,7 +127,7 @@ add_test(trackDot2WithAutoDetection trackDot2WithAutoDetection -c ${SHORT_OPTION
 add_test(trackMeCircle    trackMeCircle -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 add_test(trackMeEllipse   trackMeEllipse -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 add_test(trackMeLine      trackMeLine -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
-#add_test(trackMeNurbs     trackMeNurbs -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+add_test(trackMeNurbs     trackMeNurbs -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 add_test(trackDot         trackDot -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 add_test(trackDot2        trackDot2 -c ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 
@@ -206,6 +206,23 @@ add_test(templateTrackerPyramidal-ZNCCInverseCompositional-Translation   templat
 add_test(templateTrackerPyramidal-ZNCCInverseCompositional-RT            templateTracker -c -l 2 -t 5 -w 5 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
 
 if(BUILD_MODULE_visp_tt_mi)
+  add_test(templateTrackerPyramidal-MIESM-HomographySL3                   templateTracker -c -l 10 -t 6 -w 2 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIESM-Translation                     templateTracker -c -l 10 -t 6 -w 4 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+
+  add_test(templateTrackerPyramidal-MIForwardAdditional-Affine            templateTracker -c -l 10 -t 7 -w 0 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardAdditional-Homography        templateTracker -c -l 10 -t 7 -w 1 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardAdditional-HomographySL3     templateTracker -c -l 10 -t 7 -w 2 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardAdditional-SRT               templateTracker -c -l 10 -t 7 -w 3 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardAdditional-Translation       templateTracker -c -l 10 -t 7 -w 4 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardAdditional-RT                templateTracker -c -l 10 -t 7 -w 5 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+
+  add_test(templateTrackerPyramidal-MIForwardCompositional-Affine         templateTracker -c -l 10 -t 8 -w 0 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardCompositional-Homography     templateTracker -c -l 10 -t 8 -w 1 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardCompositional-HomographySL3  templateTracker -c -l 10 -t 8 -w 2 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardCompositional-SRT            templateTracker -c -l 10 -t 8 -w 3 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardCompositional-Translation    templateTracker -c -l 10 -t 8 -w 4 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+  add_test(templateTrackerPyramidal-MIForwardCompositional-RT             templateTracker -c -l 10 -t 8 -w 5 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
+
   add_test(templateTrackerPyramidal-MIInverseCompositional-Affine        templateTracker -c -l 2 -t 9 -w 0 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
   add_test(templateTrackerPyramidal-MIInverseCompositional-Homography    templateTracker -c -l 2 -t 9 -w 1 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})
   add_test(templateTrackerPyramidal-MIInverseCompositional-HomographySL3 templateTracker -c -l 2 -t 9 -w 2 -p ${SHORT_OPTION_TO_DISABLE_DISPLAY})

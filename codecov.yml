@@ -17,6 +17,7 @@ ignore:
   - "**/apps/"
   - "**/samples/"
   - "**/tutorial/"
+  - "**/modules/core/src/tools/file/basisu_miniz.h"
   - "**/modules/gui"
   - "**/modules/io/src/parallel-port"
   - "**/modules/robot"
